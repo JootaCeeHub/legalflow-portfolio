@@ -105,7 +105,7 @@ En ejecución, `App.tsx` compone proveedores (query client, auth, RBAC, app cont
 git clone <url-del-repositorio>
 
 # 2) Entrar al proyecto
-cd LegalFlow_Asistencia_legal
+cd legalflow-portfolio
 
 # 3) Instalar dependencias
 npm install
